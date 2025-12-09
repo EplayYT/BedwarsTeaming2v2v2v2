@@ -1,5 +1,5 @@
 # BedWars 2v2v2v2 Takım Plugin (Java 8)
-#bedwars için
+bedwars için
 
 Bu plugin, Minecraft sunucuları için otomatik **2v2v2v2 BedWars takım sistemi** sağlar.
 
