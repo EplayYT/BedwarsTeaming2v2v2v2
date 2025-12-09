@@ -1,0 +1,7 @@
+name: MinigameTeaming
+main: me.plugin.Main
+version: 1.0
+api-version: 1.16.5
+commands:
+  takim:
+    description: Takımını gösterir
